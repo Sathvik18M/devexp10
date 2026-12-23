@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         REGISTRY   = "localhost:5000"
-        IMAGE_NAME = "student-demo-app"
+        IMAGE_NAME = "registry"
 
         PYTHON = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
 
